@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>exam</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <div class="app-container">
+      <h1>Xodimlar</h1>
+      <div class="form-card">
+        <input type="text" class="fullName" placeholder="To'liq ism" />
+        <input type="number" id="age" placeholder="Yosh" />
+        <input type="text" id="position" placeholder="Lavozim" />
+        <input type="number" id="salary" placeholder="Maosh" />
+        <input type="number" id="phone" placeholder="Telefon raqam" />
+        <button class="btn-add">Qo'shish</button>
+      </div>
+
+      <div class="search-card">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Qidirish (ism bo'yicha)..."
+        />
+      </div>
+
+      <div id="employeeList" class="grid">
+        
+      </div>
+    </div>
+
+    <script type="module" src="main.js" defer></script>
+  </body>
+</html>
